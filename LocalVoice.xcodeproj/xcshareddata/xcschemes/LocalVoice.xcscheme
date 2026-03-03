@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "2600"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "B3E422752EC4C80700EA498C"
+               BuildableName = "LocalVoice.app"
+               BlueprintName = "LocalVoice"
+               ReferencedContainer = "container:LocalVoice.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      shouldAutocreateTestPlan = "YES">
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "B3E422752EC4C80700EA498C"
+            BuildableName = "LocalVoice.app"
+            BlueprintName = "LocalVoice"
+            ReferencedContainer = "container:LocalVoice.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "B3E422752EC4C80700EA498C"
+            BuildableName = "LocalVoice.app"
+            BlueprintName = "LocalVoice"
+            ReferencedContainer = "container:LocalVoice.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+      <PostActions>
+         <ExecutionAction
+            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
+            <ActionContent
+               title = "Run Script"
+               scriptText = "# Fix MinimumOSVersion in archived frameworks&#10;ARCHIVE_FRAMEWORKS=&quot;${ARCHIVE_PRODUCTS_PATH}/Applications/${PRODUCT_NAME}.app/Frameworks&quot;&#10;&#10;for framework in &quot;onnxruntime.framework&quot; &quot;onnxruntime_extensions.framework&quot;; do&#10;    PLIST=&quot;${ARCHIVE_FRAMEWORKS}/${framework}/Info.plist&quot;&#10;    if [ -f &quot;$PLIST&quot; ]; then&#10;        /usr/libexec/PlistBuddy -c &quot;Add :MinimumOSVersion string 12.0&quot; &quot;$PLIST&quot; 2&gt;/dev/null || \&#10;        /usr/libexec/PlistBuddy -c &quot;Set :MinimumOSVersion 12.0&quot; &quot;$PLIST&quot;&#10;        echo &quot;Fixed MinimumOSVersion in ${framework}&quot;&#10;    fi&#10;done&#10;">
+            </ActionContent>
+         </ExecutionAction>
+      </PostActions>
+   </ArchiveAction>
+</Scheme>
