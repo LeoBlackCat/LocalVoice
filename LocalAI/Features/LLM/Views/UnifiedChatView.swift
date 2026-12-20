@@ -480,6 +480,12 @@ struct UnifiedChatView<Manager>: View where Manager: LLMProvidingWithRAG & Obser
         // Setup voice conversation callbacks
         voiceConvManager.onUserMessageFinalized = { message in
             print("📝 [UnifiedChatView] User voice message finalized: \"\(message)\"")
+            // Grammar coach: check what was just said, show the fix if there is one.
+            Task { @MainActor in
+                if let correction = await GrammarCoach.shared.check(message) {
+                    self.showToast("Grammar: \(correction.corrected)")
+                }
+            }
         }
 
         voiceConvManager.onAssistantResponseComplete = { _ in

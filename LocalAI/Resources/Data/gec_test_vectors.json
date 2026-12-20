@@ -1,0 +1,319 @@
+[
+{
+"text": "He go to work every day.",
+"input_ids": [
+873,
+75,
+10,
+216,
+281,
+12,
+161,
+334,
+239,
+5,
+1
+],
+"output_ids": [
+216,
+1550,
+12,
+161,
+334,
+239,
+5
+],
+"output": "He goes to work every day."
+},
+{
+"text": "I have went there last year.",
+"input_ids": [
+873,
+75,
+10,
+27,
+43,
+877,
+132,
+336,
+215,
+5,
+1
+],
+"output_ids": [
+27,
+877,
+132,
+336,
+215,
+5
+],
+"output": "I went there last year."
+},
+{
+"text": "She don't like coffee.",
+"input_ids": [
+873,
+75,
+10,
+451,
+278,
+31,
+17,
+114,
+1975,
+5,
+1
+],
+"output_ids": [
+451,
+744,
+31,
+17,
+114,
+1975,
+5
+],
+"output": "She doesn't like coffee."
+},
+{
+"text": "I am agree with you.",
+"input_ids": [
+873,
+75,
+10,
+27,
+183,
+2065,
+28,
+25,
+5,
+1
+],
+"output_ids": [
+27,
+2065,
+28,
+25,
+5
+],
+"output": "I agree with you."
+},
+{
+"text": "We was very tired after the trip.",
+"input_ids": [
+873,
+75,
+10,
+101,
+47,
+182,
+7718,
+227,
+8,
+1469,
+5,
+1
+],
+"output_ids": [
+101,
+130,
+182,
+7718,
+227,
+8,
+1469,
+5
+],
+"output": "We were very tired after the trip."
+},
+{
+"text": "I bought new phone yesterday.",
+"input_ids": [
+873,
+75,
+10,
+27,
+2944,
+126,
+951,
+4981,
+5,
+1
+],
+"output_ids": [
+27,
+2944,
+3,
+9,
+126,
+951,
+4981,
+5
+],
+"output": "I bought a new phone yesterday."
+},
+{
+"text": "It depends from the weather.",
+"input_ids": [
+873,
+75,
+10,
+94,
+5619,
+45,
+8,
+1969,
+5,
+1
+],
+"output_ids": [
+94,
+5619,
+30,
+8,
+1969,
+5
+],
+"output": "It depends on the weather."
+},
+{
+"text": "I didn't went to the meeting.",
+"input_ids": [
+873,
+75,
+10,
+27,
+737,
+31,
+17,
+877,
+12,
+8,
+1338,
+5,
+1
+],
+"output_ids": [
+27,
+737,
+31,
+17,
+281,
+12,
+8,
+1338,
+5
+],
+"output": "I didn't go to the meeting."
+},
+{
+"text": "There is many people in the room.",
+"input_ids": [
+873,
+75,
+10,
+290,
+19,
+186,
+151,
+16,
+8,
+562,
+5,
+1
+],
+"output_ids": [
+290,
+130,
+186,
+151,
+16,
+8,
+562,
+5
+],
+"output": "There were many people in the room."
+},
+{
+"text": "I live here since 2020.",
+"input_ids": [
+873,
+75,
+10,
+27,
+619,
+270,
+437,
+6503,
+5,
+1
+],
+"output_ids": [
+27,
+43,
+4114,
+270,
+437,
+6503,
+5
+],
+"output": "I have lived here since 2020."
+},
+{
+"text": "He said me that he was busy.",
+"input_ids": [
+873,
+75,
+10,
+216,
+243,
+140,
+24,
+3,
+88,
+47,
+3164,
+5,
+1
+],
+"output_ids": [
+216,
+1219,
+140,
+24,
+3,
+88,
+47,
+3164,
+5
+],
+"output": "He told me that he was busy."
+},
+{
+"text": "I look forward to meet you.",
+"input_ids": [
+873,
+75,
+10,
+27,
+320,
+1039,
+12,
+942,
+25,
+5,
+1
+],
+"output_ids": [
+27,
+320,
+1039,
+12,
+1338,
+25,
+5
+],
+"output": "I look forward to meeting you."
+}
+]
